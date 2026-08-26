@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INNOVACIÓN TECNOLÓGICA SAS</title>
+<style>
+    body{
+        font-family: 'Lucida Sans', sans-serif;
+        box-sizing:border-box;
+        margin: 0;
+        padding: 0;
+    }
+    header{
+        background-color: rgb(15, 29, 109);
+        color: white;
+        padding: 10px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    nav a{
+        color: rgb(241, 239, 239);
+        margin-left: 20px;
+        text-decoration: none;
+    }
+    .boton{
+        background-color: rgb(96, 136, 187);
+        color: black;
+        padding: 10px 20px;
+        display: inline;
+        margin-top: 20px;
+        border-radius: 5px;
+        text-decoration: none;
+    } 
+    .boton:hover{
+        background-color: rgb(230, 225, 224);
+    }
+    .container{
+        text-align: center;
+        padding: 20px;
+        background-color: rgb(182, 197, 202);
+        border-radius: 10px;
+        box-shadow: 0 4px 8px navajowhite (0, 0, 0, 0.1);
+    }
+    .marcas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    background: white;
+    flex-wrap: wrap;
+    }
+    .marcas img {
+    height: 35px;
+    width: auto;
+    transition: 0.3s;
+    }
+    .doble-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+    }
+
+    .info, .beneficios {
+    width: 50%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px rgba(56, 58, 196, 0.1);
+    }
+
+    @media (max-width: 768px) {
+    .doble-info {
+        flex-direction: column;
+    }
+
+    .info, .beneficios {
+        width: 100%;
+    }
+}
+    .items div{
+    background:#e3f2fd;
+    padding:15px;
+    border-radius:8px;
+    }
+    
+    footer{
+    background: rgb(94, 85, 218);
+    color:white;
+    text-align:center;
+    padding:5px;
+    margin-top:30px;
+    }
+
+</style>
+</head>
+<body>
+    <header>
+        <h1>INNOVACIÓN TECNOLÓGICA S.A.S</h1>
+        <nav>
+            <a href="index.html" class="boton">Inicio</a>
+            <a href="productos.html" class="boton">Productos</a>
+        </nav>
+    </header>
+    <div class = "container">
+        <h1> Bienvenidos a Innovación Tecnológica S.A.S</h1>
+        <p>En esta pagina encontraras todo lo relacionado con productos 
+           tecnologicos de alta calidad, te ofrecemos equipos como celulares,
+           laptops y tabletas. </p>
+         </div>
+    
+<section class="marcas">
+    <img src="samsung.png" alt="Samsung">
+    <img src="motorola.png" alt="Motorola">
+    <img src="oppo.png" alt="Oppo">
+    <img src="xiaomi.png" alt="Xiaomi">
+    <img src="hp.png" alt="HP">
+    <img src="lenovo.png" alt="Lenovo">
+</section>
+
+<section class="doble-info">
+
+    <div class="info">
+        <h2>¿Quiénes somos?</h2>
+        <p>
+            En Innovación Tecnológica S.A.S somos una empresa dedicada a la comercialización 
+            de productos tecnológicos de alta calidad, brindando soluciones confiables 
+            para hogares y empresas en Colombia.
+        </p>
+        <h3> Ubicación </h3>
+        <p> Cra 12 #45-67, Sogamoso, Colombia </p>
+        <h3> Contacto </h3>     
+        <p> Teléfono: +57 310 246 5160</p>
+        <p> Correo electrónico: info@innovaciontecnologica.com </p>
+    </div>
+
+    <div class="beneficios">
+        <h2>¿Por qué elegirnos?</h2>
+        <div class="items">
+            <div>✔ Productos originales</div>
+            <div>✔ Garantía en todos los equipos</div>
+            <div>✔ Envíos a nivel nacional</div>
+            <div>✔ Soporte técnico especializado</div>
+        </div>
+    </div>
+
+</section>
+
+    
+        <footer>
+        <p>&copy; 2026 INNOVACIÓN TECNOLÓGICA S.A.S</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Innovación Tecnológica</title>
+
+<style>
+    body{
+    font-family: 'Lucida Sans', sans-serif;
+    box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+    }
+    header{
+    background-color: rgb(15, 29, 109);
+    color: white;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+    nav a{
+    color:rgb(241, 239, 239);
+    margin-left:20px;
+    text-decoration:none;
+    }
+    .boton{
+        background-color: rgb(96, 136, 187);
+        color: black;
+        padding: 10px 20px;
+        display: inline;
+        margin-top: 20px;
+        border-radius: 5px;
+        text-decoration: none;
+    } 
+    .boton:hover{
+        background-color: rgb(230, 225, 224);
+    }
+    .titulo{
+    text-align:center;
+    padding:30px;
+    }
+    .productos{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+    padding:40px;
+    }
+    .card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0px 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img{
+    width:100%;
+    height:200px;
+    object-fit:contain;
+    }
+
+    .precio{
+    font-weight:bold;
+    margin:10px 0;
+    }
+
+    .descripcion {
+    text-align: left;
+    margin-top: 10px;
+    padding-left: 20px;
+    font-size: 14px;
+    }
+
+    .descripcion li {
+    margin-bottom: 5px;
+    }
+    button{
+    background: rgb(96, 136, 187);
+    border:none;
+    padding:8px 15px;
+    cursor:pointer;
+    }
+
+    footer{
+    background: rgb(94, 85, 218);
+    color:white;
+    text-align:center;
+    padding:5px;
+    margin-top:30px;
+    }
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>INNOVACIÓN TECNOLÓGICA S.A.S</h1>
+        <nav>
+            <a href="index.html" class="boton">Inicio</a>
+            <a href="productos.html" class="boton">Productos</a>
+        </nav>
+    </header>
+
+    <div class="titulo">
+        <h2>Nuestros Productos</h2>
+    </div>
+
+<section class="productos">
+
+    <div class="card">
+        <img src="A07.png">
+        <h3>Samsumg Galaxy A07</h3>
+        <p class="precio">$1.700.000</p>
+        <button>Comprar</button>
+        
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>128 GB almacenamiento / 4 GB RAM</li>
+        <li>Pantalla PLS LCD</li>
+        <li>Cámara principal 50 MP AF</li>
+        <li>Cámara frontal 8 MP FF</li>
+        <li>Batería 5000 mAh</li>
+        <li>Procesador MediaTek | MT6789V/CD</li>
+    </div>
+
+    <div class="card">
+        <img src="A17.jpg">
+        <h3>Samsung Galaxy A17</h3>
+        <p class="precio">$850.000</p>
+        <button>Comprar</button>
+
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>256 GB almacenamiento / 8 GB RAM</li>
+        <li>Pantalla AMOLED</li>
+        <li>Cámara principal 50 MP + 5MP + 2MP</li>
+        <li>Cámara frontal 13 MP</li>
+        <li>Batería 5000 mAh</li>
+        <li>Procesador G99 (MT6789)</li>
+    </ul>
+    </div>
+
+    <div class="card">
+        <img src="A27.png">
+        <h3>Samsumg Galaxy A27</h3>
+        <p class="precio">$1.200.000</p>
+        <button>Comprar</button>
+
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>256 GB almacenamiento / 8 GB RAM</li>
+        <li>Pantalla AMOLED</li>
+        <li>Cámara principal 50 MP + 12MP + 5MP</li>
+        <li>Cámara frontal 12 MP</li>
+        <li>Batería 5000 mAh</li>
+        <li>Procesador Snapdragon 6 Gen 3</li>
+    </ul>
+  </div>
+
+    <div class="card">
+        <img src="A37.jpg">
+        <h3>Samsumg Galaxy A37</h3>
+        <p class="precio">$1.700.000</p>
+        <button>Comprar</button>
+        
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>256 GB almacenamiento / 8 GB RAM</li>
+        <li>Pantalla AMOLED</li>
+        <li>Cámara principal 50 MP + 8MP + 5MP</li>
+        <li>Cámara frontal 12 MP</li>
+        <li>Batería 5000 mAh</li>
+        <li>Procesador Exynos 1480</li>
+    </div>
+
+    <div class="card">
+        <img src="G86.jfif">
+        <h3>Motorola Moto G86</h3>
+        <p class="precio">$900.000</p>
+        <button>Comprar</button>
+        
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>256 GB almacenamiento / 8 GB RAM</li>
+        <li>Cámara principal 50 MP</li>
+        <li>Cámara frontal 32 MP</li>
+        <li>Batería 5200 mAh</li>
+        <li>Procesador Mediatek Dimensity 7300</li>
+    </div>
+
+    <div class="card">
+        <img src="Edge50.png">
+        <h3>Motorola Edge 50</h3>
+        <p class="precio">$1.100.000</p>
+        <button>Comprar</button>
+        
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>256 GB almacenamiento / 12 GB RAM</li>
+        <li>Cámara principal 50 MP</li>
+        <li>Cámara frontal 32 MP</li>
+        <li>Batería 5000 mAh</li>
+        <li>Procesador Qualcomm Snapdragon 7 Gen 1</li>
+    </div>
+    
+    <div class="card">
+        <img src="A5M.jpg">
+        <h3>OPPO A5M</h3>
+        <p class="precio">$900.000</p>
+        <button>Comprar</button>
+        
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>256 GB almacenamiento / 8 GB RAM</li>
+        <li>Cámara principal 50 MP + 2MP</li>
+        <li>Cámara frontal 5 MP</li>
+        <li>Batería 6000 mAh</li>
+        <li>Procesador SNAPDRAGON 6s 4G Gen1</li>
+    </div>
+
+    <div class="card">
+        <img src="A6s.png">
+        <h3>OPPO A6s</h3>
+        <p class="precio">$1.700.000</p>
+        <button>Comprar</button>
+        
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>256 GB almacenamiento / 6 GB RAM</li>
+        <li>Cámara principal 50 MP + 2MP</li>
+        <li>Cámara frontal 16 MP</li>
+        <li>Batería 7000 mAh</li>
+        <li>Procesador Qualcomm Snapdragon 685</li>
+    </div>
+
+    <div class="card">
+        <img src="Tablet.jpg">
+        <h3>Tablet XIAOMI Redmi Pad Pro</h3>
+        <p class="precio">$900.000</p>
+        <button>Comprar</button>
+        
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>256 GB almacenamiento / 8 GB RAM</li>
+        <li>Cámara principal 8 Mpx</li>
+        <li>Cámara frontal 8 Mpx</li>
+        <li>Batería 10000 mAh</li>
+        <li>Procesador Snapdragon® 7s Gen 2</li>
+    </div>
+
+    <div class="card">
+        <img src="Note15.jfif">
+        <h3>XIAOMI Redmi Note 15 Pro</h3>
+        <p class="precio">$1.000.000</p>
+        <button>Comprar</button>
+        
+        <p><strong>Descripción:</strong></p>
+        <ul class="descripcion">
+        <li>512 GB almacenamiento / 8 GB RAM</li>
+        <li>Cámara principal 50 MP</li>
+        <li>Cámara frontal 15 MP</li>
+        <li>Batería 7000 mAh</li>
+        <li>Procesador MediaTek Dimensity 7400 Ultra</li>
+    </div>
+
+
+</section>
+
+    <footer>
+        <p>&copy; 2026 INNOVACIÓN TECNOLÓGICA S.A.S</p>
+    </footer>
+
+</body>
+</html>
